@@ -1,0 +1,49 @@
+{
+  "edition_id": "sample-weekend",
+  "cutoff_utc": "2025-01-18T09:00:00Z",
+  "prepared_at_utc": "2025-01-18T09:05:00Z",
+  "sources": [
+    {
+      "id": "market-bulletin",
+      "url": "https://example.org/fictional-market-bulletin",
+      "published_at_utc": "2025-01-18T08:45:00Z",
+      "observed_at_utc": "2025-01-18T08:30:00Z"
+    },
+    {
+      "id": "hypothetical-policy-note",
+      "url": "https://example.org/fictional-policy-note",
+      "published_at_utc": "2025-01-18T08:50:00Z",
+      "observed_at_utc": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "model-quote",
+      "kind": "observed",
+      "text": "In this synthetic example, the fictional index printed 101.2 at 08:30 UTC.",
+      "source_ids": [
+        "market-bulletin"
+      ],
+      "observation_time_utc": "2025-01-18T08:30:00Z"
+    },
+    {
+      "id": "driver-uncertain",
+      "kind": "attributed",
+      "text": "The fictional bulletin associates the move with a policy update; it does not establish causation.",
+      "source_ids": [
+        "market-bulletin",
+        "hypothetical-policy-note"
+      ],
+      "observation_time_utc": null
+    },
+    {
+      "id": "conditional-outlook",
+      "kind": "scenario",
+      "text": "If the hypothetical policy is withdrawn, the reported interpretation may no longer apply.",
+      "source_ids": [
+        "hypothetical-policy-note"
+      ],
+      "observation_time_utc": null
+    }
+  ]
+}

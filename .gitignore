@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.sqlite*
+.coverage
+.pytest_cache/
+local/
+outputs/
+private/

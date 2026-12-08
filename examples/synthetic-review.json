@@ -1,0 +1,18 @@
+{
+  "edition_id": "sample-weekend",
+  "packet_sha256": "bb30a1500a3e20e8a3217e317b648a06afe2d50f1c01509dc0be9bf69328fdd5",
+  "reviewer": "Fictional reviewer",
+  "reviewed_at_utc": "2025-01-18T09:45:00Z",
+  "decision": "approve",
+  "independent_review": true,
+  "checks": {
+    "facts_and_numbers": true,
+    "source_timing": true,
+    "counterevidence_and_uncertainty": true,
+    "links_and_attribution": true
+  },
+  "source_use": {
+    "market-bulletin": "allowed",
+    "hypothetical-policy-note": "allowed"
+  }
+}
